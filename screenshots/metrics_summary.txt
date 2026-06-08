@@ -1,0 +1,16 @@
+Dataset shape: (11991, 10)
+Turnover rate: 16.60%
+Best model: Gradient Boosting
+
+                     CV F1 (Mean)     AUC  Precision (Left)  Recall (Left)  F1 (Left)
+Model                                                                                
+Logistic Regression        0.8558  0.8116            0.4511         0.5905     0.5114
+Random Forest              0.9792  0.9743            0.9450         0.9070     0.9256
+Gradient Boosting          0.9655  0.9794            0.8711         0.9171     0.8935
+
+Risk Zone Counts:
+risk_zone
+Safe Zone           1851
+High-Risk Zone       339
+Low-Risk Zone        150
+Medium-Risk Zone      59
